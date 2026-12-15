@@ -15,7 +15,7 @@
 &nbsp;
 ![english](https://img.shields.io/badge/english-C1-0d1117?style=flat-square&labelColor=13281f)
 &nbsp;
-![roles](https://img.shields.io/badge/open_to-forward--deployed_%2F_solutions_engineering-0d1117?style=flat-square&labelColor=003344)
+![roles](https://img.shields.io/badge/open_to-AI_automation_%2F_startups-0d1117?style=flat-square&labelColor=003344)
 
 </div>
 
@@ -23,7 +23,20 @@
 
 ## about
 
-I build accessibility and trust infrastructure for Spanish-speaking users. Most of my work sits where local-first systems, automation, and AI security meet: Python/FastAPI backends, API integrations, prompt-injection-aware workflows, and products built for LATAM constraints.
+I direct AI coding agents and I verify what they build.
+
+- Co-founder and CTO of Mirai, a pre-launch AI startup (Aug–Dec 2026). I ran engineering:
+  decisions, release process, audits, cloud deployment and hand testing. We stopped
+  before launch.
+- LuchoLabs, my studio: I built and sold a WhatsApp AI assistant to Reserva Natural Fute,
+  a bird reserve, and maintain it. It is paused until January 2027 while the road to the
+  reserve is closed.
+- Before: QA for a US game studio, technical support, and a thesis on live captioning
+  that SENA adopted.
+
+Actively looking for a full-time remote role in AI automation, or in technical support or operations. Startups that build with AI agents especially. Also: AI assistants for small businesses, and agent setup for small dev teams.
+
+English C1 · Spanish native · Bogotá
 
 ---
 
@@ -31,9 +44,11 @@ I build accessibility and trust infrastructure for Spanish-speaking users. Most 
 
 | project | status | why it exists |
 |---------|--------|---------------|
-| [**Boveda**](https://lucholabs.dev/lab#bvd) | in progress | local-first personal finance dashboard for Colombian bank accounts; parses Bancolombia, Nequi, and Daviplata exports into SQLite |
-| [**Anti-Phishing Shield**](https://lucholabs.dev/lab#phs) | prototype | plain-language phishing warnings for elderly and non-technical users in Spanish and English |
-| [**SUPERFARM**](https://lucholabs.dev/lab#sfm) | research | open agricultural intelligence runtime with shared farm memory, modular specialist agents, and pluggable model routing |
+| [**cameIAndo**](https://lucholabs.dev/lab#cmd) | building now · until January 2027 | job search for Colombia: it reads employer career pages and hands you one filtered list a day |
+| [**WhatsApp assistant**](https://lucholabs.dev/lab#wsp) | paying client · paused until January 2027 | WhatsApp AI assistant for reserves and lodges, built and sold to Reserva Natural Fute |
+| [**SUPERFARM**](https://lucholabs.dev/lab#sfm) | research note | a shared context that farm agents reason over; an idea, not yet tested with farmers, no code |
+| [**metodology**](https://github.com/lualducor/metodology) | published | a written delivery method for AI-assisted projects, with a validation script and tests |
+| [**intel-dashboard**](https://github.com/lualducor/intel-dashboard) | repo | |
 | [**polybar-cyberpunk-hud**](https://github.com/lualducor/polybar-cyberpunk-hud) | open source | dual-monitor Linux HUD with AI spend tracking, Klipper monitoring, and system controls |
 | [**lucholabs.dev**](https://lucholabs.dev) | live | portfolio, build log, talks archive, and the canonical source of truth for my current work |
 
@@ -41,9 +56,9 @@ I build accessibility and trust infrastructure for Spanish-speaking users. Most 
 
 ## signal
 
-- [Panelist at the AI & Cybersecurity Forum](https://lucholabs.dev/talks/ai-cybersecurity-2026) in Bogota on May 16, 2026, on agent models, emerging threats, and prompt injection attacks.
-- [Meritorious thesis publication](https://repositorio.ecci.edu.co/entities/publication/7fd3d03e-a92f-4be0-8b53-f291f6337808) ([context](https://lucholabs.dev/lab#thesis)): open-source live captioning system adopted by SENA Regional Amazonas and Universidad ECCI.
-- Open to full-time remote Forward-Deployed Engineer and Solutions Engineer roles at AI-native companies.
+- Lightning talk at AI Tinkerers Bogotá (May 2026); [panelist at the AI & Cybersecurity Forum](https://lucholabs.dev/talks/ai-cybersecurity-2026) in Bogotá (May 2026) and the Cybersecurity Forum Bogotá (2025).
+- [Meritorious thesis publication](https://repositorio.ecci.edu.co/entities/publication/7fd3d03e-a92f-4be0-8b53-f291f6337808) ([context](https://lucholabs.dev/lab#thesis)): a live-captioning proof of concept for students with hearing loss. SENA Regional Amazonas adopted the thesis and used the documentation to build its own tool.
+- lucholabs.dev · [linkedin.com/in/lualducor](https://www.linkedin.com/in/lualducor)
 
 ---
 
@@ -83,7 +98,7 @@ I build accessibility and trust infrastructure for Spanish-speaking users. Most 
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=7fffd4)](https://www.linkedin.com/in/luis-alberto-duarte-cortes-97748171/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=7fffd4)](https://www.linkedin.com/in/lualducor)
 &nbsp;
 [![Email](https://img.shields.io/badge/lualducor@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=7fffd4)](mailto:lualducor@gmail.com)
 &nbsp;

@@ -1,6 +1,6 @@
 <svg width="1200" height="260" viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Luis Alberto Duarte Cortes GitHub banner light theme</title>
-  <desc id="desc">Light profile banner with the name lualducor, a subtitle about accessibility and trust infrastructure, and a side panel listing focus areas.</desc>
+  <desc id="desc">Light profile banner with the name lualducor, a subtitle about directing AI agents and verifying what they build, and a side panel listing focus areas.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#f7f3e8"/>
@@ -28,16 +28,16 @@
   <rect x="822" y="212" width="328" height="8" rx="4" fill="#0b776f" opacity="0.35"/>
 
   <text x="42" y="46" font-family="monospace" font-size="16" letter-spacing="2.6" fill="#36554f" opacity="0.92">
-    FORWARD-DEPLOYED ENGINEERING // BOGOTA -&gt; REMOTE
+    AI AUTOMATION &amp; TECH OPS // BOGOTA -&gt; REMOTE
   </text>
   <text x="42" y="118" font-family="monospace" font-size="66" font-weight="700" letter-spacing="3" fill="#0d1117">
     lualducor
   </text>
   <text x="44" y="160" font-family="monospace" font-size="24" fill="#0b4d48">
-    accessibility + trust infrastructure
+    i direct ai agents + verify the build
   </text>
   <text x="44" y="204" font-family="monospace" font-size="18" fill="#36554f" opacity="0.9">
-    python  .  fastapi  .  local-first systems  .  ai security
+    claude code  .  codex  .  n8n  .  google cloud
   </text>
 
   <text x="850" y="64" font-family="monospace" font-size="14" letter-spacing="2.2" fill="#36554f">
@@ -45,13 +45,13 @@
   </text>
 
   <rect x="850" y="82" width="112" height="28" rx="14" fill="#f8fcfb" stroke="#0b776f" stroke-opacity="0.3"/>
-  <text x="869" y="101" font-family="monospace" font-size="13" fill="#0b4d48">local-first</text>
+  <text x="869" y="101" font-family="monospace" font-size="13" fill="#0b4d48">ai agents</text>
 
   <rect x="972" y="82" width="132" height="28" rx="14" fill="#f8fcfb" stroke="#0b776f" stroke-opacity="0.3"/>
-  <text x="986" y="101" font-family="monospace" font-size="13" fill="#0b4d48">accessibility</text>
+  <text x="986" y="101" font-family="monospace" font-size="13" fill="#0b4d48">verification</text>
 
   <rect x="850" y="120" width="155" height="28" rx="14" fill="#f8fcfb" stroke="#0b776f" stroke-opacity="0.3"/>
-  <text x="864" y="139" font-family="monospace" font-size="13" fill="#0b4d48">prompt injection</text>
+  <text x="864" y="139" font-family="monospace" font-size="13" fill="#0b4d48">orchestration</text>
 
   <rect x="1015" y="120" width="89" height="28" rx="14" fill="#f8fcfb" stroke="#0b776f" stroke-opacity="0.3"/>
   <text x="1034" y="139" font-family="monospace" font-size="13" fill="#0b4d48">latam</text>
