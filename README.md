@@ -48,7 +48,7 @@ English C1 · Spanish native · Bogotá
 | [**WhatsApp assistant**](https://lucholabs.dev/lab#wsp) | paying client · paused until January 2027 | WhatsApp AI assistant for reserves and lodges, built and sold to Reserva Natural Fute |
 | [**SUPERFARM**](https://lucholabs.dev/lab#sfm) | research note | a shared context that farm agents reason over; an idea, not yet tested with farmers, no code |
 | [**metodology**](https://github.com/lualducor/metodology) | published | a written delivery method for AI-assisted projects, with a validation script and tests |
-| [**intel-dashboard**](https://github.com/lualducor/intel-dashboard) | repo | |
+| [**intel-dashboard**](https://github.com/lualducor/intel-dashboard) | repo | local-first news triage: fetches trusted sources, removes duplicates, and scores each article with an explainable, deterministic pipeline |
 | [**polybar-cyberpunk-hud**](https://github.com/lualducor/polybar-cyberpunk-hud) | open source | dual-monitor Linux HUD with AI spend tracking, Klipper monitoring, and system controls |
 | [**lucholabs.dev**](https://lucholabs.dev) | live | portfolio, build log, talks archive, and the canonical source of truth for my current work |
 
